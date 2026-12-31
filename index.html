@@ -635,56 +635,6 @@ footer{border-top:1px solid var(--line);padding:40px 0 0;background:#080808}
 @media(max-width:430px){.hero-pill{font-size:.64rem;gap:5px;padding:5px 5px 5px 9px;max-width:100%}.hero-pill .stars{font-size:.56rem}.hero-pill .tag{font-size:.56rem;padding:3px 7px}}
 @media(max-width:340px){.hero-pill{font-size:.58rem;gap:4px;padding:4px 4px 4px 8px}.hero-pill .stars{font-size:.5rem}.hero-pill .tag{font-size:.52rem;padding:2px 6px}}
 
-
-/* ===== HAPPY NEW YEAR OFFER (shows only on 1 January, IST) ===== */
-.ny-banner{position:relative;max-width:760px;margin:-10px auto 30px;padding:22px 24px 20px;border-radius:24px;text-align:center;overflow:hidden;isolation:isolate;
-  background:radial-gradient(circle at 15% 0%,rgba(255,196,0,.28),transparent 55%),radial-gradient(circle at 85% 100%,rgba(255,80,120,.22),transparent 55%),#141416}
-.ny-banner::before{content:'';position:absolute;inset:0;border-radius:inherit;padding:2px;background:conic-gradient(from var(--ang,0deg),#FFC400,#FF5C8A,#FFE58A,#7CF5C4,#FFC400);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;animation:angSpin 3s linear infinite;z-index:2;pointer-events:none}
-.ny-banner .ny-fx{position:absolute;inset:0;pointer-events:none;z-index:0}
-.ny-banner .ny-fx i{position:absolute;top:-12px;width:7px;height:12px;border-radius:2px;opacity:.9;animation:nyFall linear infinite}
-@keyframes nyFall{to{transform:translateY(240px) rotate(540deg);opacity:0}}
-.ny-banner>*:not(.ny-fx){position:relative;z-index:1}
-.ny-kick{display:inline-flex;align-items:center;gap:8px;font-size:.72rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:#111;background:linear-gradient(90deg,#FFC400,#FFE58A);padding:6px 14px;border-radius:99px;animation:nyPulse 1.8s ease-in-out infinite}
-@keyframes nyPulse{0%,100%{box-shadow:0 0 0 0 rgba(255,196,0,.6)}60%{box-shadow:0 0 0 12px rgba(255,196,0,0)}}
-.ny-title{font-family:var(--display);font-weight:800;font-size:clamp(1.7rem,5vw,2.6rem);line-height:1.1;letter-spacing:-.03em;margin:12px 0 6px;
-  background:linear-gradient(95deg,#FFC400,#FFF3C4,#FF8FB0,#FFC400);background-size:250% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shimmer 3.5s linear infinite}
-.ny-sub{color:#e6e6e6;font-size:.95rem}
-.ny-sub b{color:#FFE58A}
-.ny-count{display:inline-flex;gap:8px;margin-top:14px;align-items:center;flex-wrap:wrap;justify-content:center}
-.ny-count small{color:var(--muted);font-size:.78rem;font-weight:600;text-transform:uppercase;letter-spacing:.1em}
-.ny-count span{min-width:54px;padding:8px 6px;border-radius:12px;background:#0b0b0c;border:1px solid rgba(255,196,0,.35);font-family:Arial,Helvetica,sans-serif;font-weight:700;font-size:1.25rem;color:#fff;line-height:1.1}
-.ny-count span em{display:block;font-style:normal;font-size:.58rem;font-weight:600;color:var(--muted);letter-spacing:.08em;text-transform:uppercase;margin-top:2px}
-.plan .ny-tag{display:none}
-.ny-on .plan .ny-tag{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:.74rem;font-weight:700;color:#FFE58A;background:linear-gradient(90deg,rgba(255,196,0,.16),rgba(255,92,138,.12));border:1px dashed rgba(255,196,0,.55);padding:8px 12px;border-radius:12px;line-height:1.35}
-.ny-on .plan .ny-tag b{color:#111;background:linear-gradient(90deg,#FFC400,#FFE58A);padding:2px 8px;border-radius:99px;font-size:.66rem;letter-spacing:.06em;text-transform:uppercase;animation:nyPulse 1.8s ease-in-out infinite}
-.ny-on .plan-price b{animation:nyGlow 2.4s ease-in-out infinite}
-@keyframes nyGlow{50%{text-shadow:0 0 22px rgba(255,196,0,.65)}}
-.ny-on .plan-off{animation:nySave 2s ease-in-out infinite}
-@keyframes nySave{50%{box-shadow:0 0 0 6px rgba(37,211,102,0),0 0 18px rgba(37,211,102,.45)}}
-.plan li.ny-extra{color:#7CF5C4;font-weight:700}
-.plan li.ny-extra::before{content:'🎁';background:rgba(124,245,196,.12);border-color:rgba(124,245,196,.45)}
-.ny-drop{animation:nyDrop .9s cubic-bezier(.22,1,.36,1)}
-@keyframes nyDrop{0%{transform:translateY(-14px) scale(1.25);opacity:0}60%{transform:translateY(2px) scale(.98);opacity:1}100%{transform:none}}
-.ny-top{position:fixed;top:0;left:0;right:0;z-index:1000;height:40px;display:none;align-items:center;justify-content:center;gap:10px;padding:0 12px;overflow:hidden;
-  background:linear-gradient(90deg,#FFC400,#FF8FB0,#FFE58A,#FFC400);background-size:300% 100%;animation:nyBar 6s linear infinite;color:#111;font-size:.84rem;font-weight:700;white-space:nowrap;text-decoration:none}
-@keyframes nyBar{to{background-position:300% 0}}
-.ny-top::after{content:'';position:absolute;top:0;left:-40%;width:30%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.6),transparent);transform:skewX(-20deg);animation:sweep 3s ease-in-out infinite}
-.ny-top b{background:#111;color:#FFE58A;padding:3px 10px;border-radius:99px;font-size:.74rem}
-.ny-top .nt-go{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:50%;background:#111;color:#FFC400;animation:nudgeR 1.2s ease-in-out infinite}
-.ny-top .nt-sp{display:inline-block;animation:nySpark 1.4s ease-in-out infinite}
-@keyframes nySpark{50%{transform:scale(1.3) rotate(15deg)}}
-body.ny-site .ny-top{display:flex}
-body.ny-site nav{top:40px}
-body.ny-site .mobile-menu{top:100px}
-body.ny-site #progress{top:40px}
-body.ny-site{scroll-padding-top:110px}
-body.ny-site #hero{padding-top:132px}
-body.ny-site #allPage,body.ny-site #legalPage{padding-top:150px}
-@media(max-width:560px){.ny-top{font-size:.72rem;gap:7px;height:36px}}@media(max-width:350px){.ny-top .nt-sp{display:none}.ny-top{font-size:.68rem;gap:5px}}@media(max-width:560px){.ny-top .nt-long{display:none}body.ny-site nav{top:36px}body.ny-site #progress{top:36px}body.ny-site .mobile-menu{top:96px}body.ny-site #hero{padding-top:118px}}
-@media(prefers-reduced-motion:reduce){.ny-top,.ny-top::after,.ny-top .nt-go,.ny-top .nt-sp{animation:none}}
-@media(max-width:560px){.ny-banner{padding:18px 14px 16px;border-radius:20px}.ny-sub{font-size:.88rem}.ny-count{gap:6px;margin-top:12px}.ny-count small{flex-basis:100%;font-size:.7rem}.ny-count span{min-width:52px;font-size:1.05rem}}
-@media(prefers-reduced-motion:reduce){.ny-banner::before,.ny-fx i,.ny-kick,.ny-title,.ny-on .plan-price b{animation:none}}
-
 /* modal */
 .modal{position:fixed;inset:0;z-index:1100;background:rgba(0,0,0,.78);backdrop-filter:blur(8px);display:flex;align-items:center;justify-content:center;padding:20px;opacity:0;pointer-events:none;transition:opacity .3s}
 .modal.open{opacity:1;pointer-events:all}
@@ -975,7 +925,6 @@ main,footer,#allPage{position:relative;z-index:2}
 </style>
 </head>
 <body>
-<a href="#plans" class="ny-top" id="nyTop" data-home><span class="nt-sp">🎉</span><b>HAPPY NEW YEAR</b><span><span class="nt-long">Offer prices + </span>5 days free<span class="nt-long"> on every plan</span> · Today only</span><span class="nt-go">→</span></a>
 <div id="progress"></div>
 <div id="spot"></div>
 
@@ -984,7 +933,6 @@ main,footer,#allPage{position:relative;z-index:2}
   <a href="#" class="logo" data-home><span class="lg"><img src="images/logo.png" alt="" onerror="this.parentElement.remove()"></span><span>Ad <span class="dot">Destini</span></span></a>
   <ul class="nav-links">
     <li><a href="#proof-hub" data-home>Reviews</a></li>
-    <li><a href="#plans" data-home>Plans</a></li>
     <li><a href="#about" data-home>About</a></li>
     <li><a href="#team" data-home>Team</a></li>
     <li><a href="#process" data-home>Process</a></li>
@@ -993,7 +941,7 @@ main,footer,#allPage{position:relative;z-index:2}
   <button class="hamburger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
 </nav>
 <div class="mobile-menu" id="mMenu">
-  <a href="#proof-hub" data-home>Reviews</a><a href="#plans" data-home>Plans</a><a href="#about" data-home>About</a><a href="#team" data-home>Team</a><a href="#process" data-home>Process</a><a href="#faq" data-home>FAQ</a>
+  <a href="#proof-hub" data-home>Reviews</a><a href="#about" data-home>About</a><a href="#team" data-home>Team</a><a href="#process" data-home>Process</a><a href="#faq" data-home>FAQ</a>
 </div>
 
 <!-- ================= HOME PAGE ================= -->
@@ -1103,33 +1051,6 @@ main,footer,#allPage{position:relative;z-index:2}
     </div>
     <div class="shot-grid" data-preview="results"></div>
     <div class="more-row" data-more="results"></div>
-  </div>
-</section>
-
-<!-- PLANS -->
-<section id="plans" style="background:var(--bg2)">
-  <div class="wrap">
-    <div class="sec-head center reveal">
-      <span class="label">Service Plans</span>
-      <h2 class="h2">Pick the Plan <em>That Fits You.</em></h2>
-      <p class="sub">Three plans, one goal: daily qualified leads. Each plan includes everything in the one before it.</p>
-    </div>
-    <div class="ny-banner" id="nyBanner" hidden>
-      <div class="ny-fx" id="nyFx"></div>
-      <span class="ny-kick">🎉 Limited offer</span>
-      <div class="ny-title">Happy New Year Offer</div>
-      <p class="ny-sub">Lower prices on every plan, plus <b>5 days extra service free</b> on every plan.<br>This offer is valid <b>only on 1st January</b>.</p>
-      <div class="ny-count" id="nyCount"><small>Offer ends in</small><span id="nyH">00<em>hrs</em></span><span id="nyM">00<em>min</em></span><span id="nyS">00<em>sec</em></span></div>
-    </div>
-    <div class="dur-wrap reveal"><div class="dur" id="durSwitch" role="tablist" aria-label="Plan length"></div></div>
-    <div class="plans stk" id="plansGrid"></div>
-    <div class="plans-note reveal">
-      <span>Price is for the full plan length you pick</span><span>Ad budget is paid by you directly to Meta</span>
-    </div>
-    <div class="cmp-wrap">
-      <button class="cmp-btn" id="cmpBtn" aria-expanded="false">Compare all packages <span class="arr">↓</span></button>
-      <div class="cmp" id="cmp"><div><div class="cmp-scroll"><table id="cmpTable"></table></div></div></div>
-    </div>
   </div>
 </section>
 
@@ -1545,15 +1466,7 @@ const PLANS = [
    prices:{1:{now:8999,was:11999},2:{now:16999,was:17999},3:{now:24999,was:26999}},
    features:['Everything in Advance','Snapchat Ads','Monthly 1:1 Strategy Call','Video Ad Script + Editing']},
 ];
-const PLAN_DURATIONS = [1,2,3];
-
-// 🎉 HAPPY NEW YEAR OFFER — shows ONLY on this date (India time). From the next day the normal prices come back by themselves.
-const OFFER = {
-  date: '2027-01-01',
-  off:  {Basic:1000, Advance:1500, Pro:1000},   // ₹ less than the normal price (same amount for 1, 2 and 3 months)
-  extraDays: {Basic:5, Advance:5, Pro:5},              // free extra service days
-};
-const OFFER_ON = new Date().toLocaleDateString('en-CA',{timeZone:'Asia/Kolkata'})===OFFER.date;   // months shown in the switch above the plans
+const PLAN_DURATIONS = [1,2,3];   // months shown in the switch above the plans
 
 const PLATFORMS = ['IDigitalPreneur','TruLearnix','Bizgurukul','LeadsArk','CareerFIXX','LeadsGuru','MillionaireTrack','MonetizeU','Gyankmao','Starteazy','RichIND','Forever','Vestige','GyaanGrowth'];
 
@@ -1808,30 +1721,27 @@ if($('#plansGrid'))$('#plansGrid').innerHTML=PLANS.map((p,i)=>`<div class="plan 
   <div class="plan-left">${p.tag?`<div class="plan-tag">${esc(p.tag)}</div>`:''}<div class="plan-name">${esc(p.name)}</div>
     <div class="plan-lvl" aria-label="Level ${i+1} of ${PLANS.length}">${PLANS.map((_,k)=>`<i class="${k<=i?'on':''}"></i>`).join('')}</div>
     <div class="plan-for">${esc(p.for)}</div>
-    <div class="plan-price"><s></s><b></b><span></span></div><span class="plan-off"></span>
-    <div class="ny-tag"><b>New Year</b>${OFFER.extraDays[p.name]?`Offer price + ${OFFER.extraDays[p.name]} days free service.`:'Offer price.'} Valid only on 1st January.</div></div>
-  <div class="plan-right"><ul>${p.features.map(f=>`<li${/^Everything in/.test(f)?' class="inc"':''} data-f="${esc(f)}"></li>`).join('')}${OFFER_ON&&OFFER.extraDays[p.name]?`<li class="ny-extra">+ ${OFFER.extraDays[p.name]} Days Extra Service Free</li>`:''}</ul>
+    <div class="plan-price"><s></s><b></b><span></span></div><span class="plan-off"></span></div>
+  <div class="plan-right"><ul>${p.features.map(f=>`<li${/^Everything in/.test(f)?' class="inc"':''} data-f="${esc(f)}"></li>`).join('')}</ul>
     <button class="btn btn-or" data-wa data-plan="${esc(p.name)}">Choose ${esc(p.name)} →</button></div></div>`).join('');
-if($('#plansGrid')){const popI=PLANS.findIndex(p=>p.popular);
- const priceOf=(p,d)=>{const pr=p.prices[d],o=OFFER_ON?(OFFER.off[p.name]||0):0;return o?{now:pr.now-o,was:pr.was}:pr;};
- if(OFFER_ON)$('#plans').classList.add('ny-on');const cls=i=>i===popI?' class="pop"':'';
+if($('#plansGrid')){const popI=PLANS.findIndex(p=>p.popular);const cls=i=>i===popI?' class="pop"':'';
  const inr=n=>'₹'+n.toLocaleString('en-IN');
  const mon=n=>n+(n>1?' months':' month');
  const fill=(t,n)=>t.replace(/\{n\}/g,n).replace(/\{days\}/g,n*30);
- const drawTable=d=>{$('#cmpTable').innerHTML=`<thead><tr><th>What you get</th>${PLANS.map((p,i)=>`<th${cls(i)}>${esc(p.name)}<small>${inr(priceOf(p,d).now)} / ${mon(d)}</small></th>`).join('')}</tr></thead>
+ const drawTable=d=>{$('#cmpTable').innerHTML=`<thead><tr><th>What you get</th>${PLANS.map((p,i)=>`<th${cls(i)}>${esc(p.name)}<small>${inr(p.prices[d].now)} / ${mon(d)}</small></th>`).join('')}</tr></thead>
   <tbody>${COMPARE.map(([f,...v])=>`<tr><td>${esc(f)}</td>${v.map((x,i)=>{x=typeof x==='string'?fill(x,d)+(x.includes('{n}')&&d>1?'s':''):x;return `<td${i===popI?' class="pop'+(typeof x==='string'?' txt':'')+'"':(typeof x==='string'?' class="txt"':'')}>${x===true?'<span class="y">✓</span>':x===false?'<span class="n">—</span>':esc(x)}</td>`;}).join('')}</tr>`).join('')}</tbody>`;};
  const cards=$$('#plansGrid .plan');
  const setDur=(d,anim)=>{
-   cards.forEach((c,i)=>{const p=PLANS[i],pr=priceOf(p,d),box=c.querySelector('.plan-price'),off=c.querySelector('.plan-off');
+   cards.forEach((c,i)=>{const p=PLANS[i],pr=p.prices[d],box=c.querySelector('.plan-price'),off=c.querySelector('.plan-off');
      box.querySelector('s').textContent=pr.was>pr.now?inr(pr.was):'';box.querySelector('b').textContent=inr(pr.now);box.querySelector('span').textContent='/ '+mon(d);
-     off.textContent=pr.was>pr.now?(OFFER_ON?`🎉 New Year: Save ${inr(pr.was-pr.now)}`:`Save ${inr(pr.was-pr.now)}`):'';off.hidden=!(pr.was>pr.now);
+     off.textContent=pr.was>pr.now?`Save ${inr(pr.was-pr.now)}`:'';off.hidden=!(pr.was>pr.now);
      c.querySelectorAll('li[data-f]').forEach(li=>li.textContent=fill(li.dataset.f,d));
      c.querySelector('[data-plan]').dataset.plan=`${p.name} (${mon(d)})`;
-     if(anim){[box,off].forEach(x=>{x.classList.remove('flip');void x.offsetWidth;x.classList.add('flip');});}if(OFFER_ON){const b=box.querySelector('b');b.classList.remove('ny-drop');void b.offsetWidth;b.classList.add('ny-drop');}});
+     if(anim){[box,off].forEach(x=>{x.classList.remove('flip');void x.offsetWidth;x.classList.add('flip');});}});
    drawTable(d);
    $$('#durSwitch button').forEach(b=>{const on=+b.dataset.d===d;b.classList.toggle('on',on);b.setAttribute('aria-selected',on);});
    const on=$('#durSwitch button.on'),pill=$('#durSwitch .pill');if(on&&pill){pill.style.left=on.offsetLeft+'px';pill.style.width=on.offsetWidth+'px';}};
- const maxSave=d=>Math.max(...PLANS.map(p=>priceOf(p,d).was-priceOf(p,d).now));
+ const maxSave=d=>Math.max(...PLANS.map(p=>p.prices[d].was-p.prices[d].now));
  $('#durSwitch').innerHTML='<span class="pill"></span>'+PLAN_DURATIONS.map((d,i)=>`<button role="tab" data-d="${d}">${mon(d).replace(/^1 month$/,'1 Month').replace(/months$/,'Months')}${i===PLAN_DURATIONS.length-1?'<em>Best value</em>':''}</button>`).join('');
  $$('#durSwitch button').forEach(b=>b.onclick=()=>setDur(+b.dataset.d,true));
  setDur(PLAN_DURATIONS[0],false);
@@ -1839,16 +1749,6 @@ if($('#plansGrid')){const popI=PLANS.findIndex(p=>p.popular);
  addEventListener('load',()=>dispatchEvent(new Event('resize')));
  const b=$('#cmpBtn'),c=$('#cmp');
  b.onclick=()=>{const o=c.classList.toggle('open');b.setAttribute('aria-expanded',o);b.firstChild.textContent=o?'Hide comparison ':'Compare all packages ';};}
-/* ---- New Year banner: confetti + countdown to midnight (India time) ---- */
-if(OFFER_ON)document.body.classList.add('ny-site');
-if(OFFER_ON&&$('#nyBanner')){$('#nyBanner').hidden=false;
-  const cols=['#FFC400','#FFE58A','#FF5C8A','#7CF5C4','#fff'];
-  $('#nyFx').innerHTML=Array.from({length:26},()=>`<i style="left:${Math.random()*100}%;background:${cols[Math.random()*cols.length|0]};animation-duration:${2.5+Math.random()*3}s;animation-delay:${-Math.random()*5}s"></i>`).join('');
-  const end=new Date(OFFER.date+'T23:59:59+05:30').getTime()+1000,pad=n=>String(n).padStart(2,'0');
-  const tick=()=>{let t=Math.max(0,end-Date.now());if(!t){location.reload();return;}
-    const h=Math.floor(t/3.6e6),m=Math.floor(t%3.6e6/6e4),s=Math.floor(t%6e4/1e3);
-    $('#nyH').firstChild.nodeValue=pad(h);$('#nyM').firstChild.nodeValue=pad(m);$('#nyS').firstChild.nodeValue=pad(s);};
-  tick();setInterval(tick,1000);}
 $('#faqList').innerHTML=FAQ.map(([q,a])=>`<div class="fq"><button class="fq-q">${q}<span class="pm"></span></button><div class="fq-a"><div><p>${a}</p></div></div></div>`).join('');
 $$('.fq-q').forEach(b=>b.onclick=()=>{const it=b.parentElement,o=it.classList.contains('open');$$('.fq.open').forEach(x=>x.classList.remove('open'));if(!o)it.classList.add('open');});
 
@@ -1913,8 +1813,7 @@ $('#apBack').onclick=goBack;$('#lgBack').onclick=()=>{location.hash='#hero';};$$
 /* ---- WhatsApp buttons open the lead form; the form opens WhatsApp with the details ---- */
 const SHEET_URL='https://script.google.com/macros/s/AKfycbyTLktfH1LZ-h3iU7HyeeF7b00LiAbH768fSQ0LHT4FFts39ruSO_rKctpfmvp8uBjoEQ/exec';
 const modal=$('#leadModal');
-let chosenPlan='';
-function openForm(e){e&&e.preventDefault();chosenPlan=(e&&e.currentTarget&&e.currentTarget.dataset&&e.currentTarget.dataset.plan)||'';stopAll();modal.classList.add('open');modal.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';setTimeout(()=>$('#m-name').focus(),300);}
+function openForm(e){e&&e.preventDefault();stopAll();modal.classList.add('open');modal.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';setTimeout(()=>$('#m-name').focus(),300);}
 function closeForm(){modal.classList.remove('open');modal.setAttribute('aria-hidden','true');document.body.style.overflow='';}
 $$('[data-wa]').forEach(b=>b.addEventListener('click',openForm));
 $('#mClose').onclick=closeForm;
@@ -1927,7 +1826,7 @@ $('#mSend').onclick=()=>{
   const name=v('m-name'),platform=v('m-platform'),phone=v('m-phone'),profession=v('m-profession'),earning=v('m-earning');
   if(!name||!platform||!phone||!profession)return formStatus('❌ Please fill Name, Platform, Phone and Profession.',false);
   if(phone.length!==10)return formStatus('❌ Phone number must be exactly 10 digits.',false);
-  const msg=`Hello Osama sir,\nI am interested in your ad service. My details:\n\n👤 *Name:* ${name}\n📋 *Platform:* ${platform}\n${chosenPlan?'📦 *Plan:* '+chosenPlan+(OFFER_ON?' (New Year offer)':'')+'\n':''}📱 *Phone:* ${phone}\n💼 *Profession:* ${profession}${earning?'\n💰 *Total Earning:* '+earning:''}\n\nPlease share me details and next steps.`;
+  const msg=`Hello Osama sir,\nI am interested in your ad service. My details:\n\n👤 *Name:* ${name}\n📋 *Platform:* ${platform}\n📱 *Phone:* ${phone}\n💼 *Profession:* ${profession}${earning?'\n💰 *Total Earning:* '+earning:''}\n\nPlease share me details and next steps.`;
   const url=`https://wa.me/${WA_NUM}?text=${encodeURIComponent(msg)}`;
   if(typeof fbq!=='undefined')fbq('track','Lead');
   if(SHEET_URL){try{const fd=new FormData();fd.append('timestamp',new Date().toLocaleString('en-IN',{timeZone:'Asia/Kolkata'}));
@@ -1957,7 +1856,7 @@ addEventListener('scroll',()=>{
 /* ---- STACKING CARDS: stick, then shrink + dim as the next card covers them ---- */
 {const stacks=$$('.stk');
  const sio3=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');sio3.unobserve(e.target);}}),{threshold:.2});
- const layout=()=>{const base=(innerWidth<=760?72:92)+(document.body.classList.contains('ny-site')?(innerWidth<=560?36:40):0),step=innerWidth<=760?10:16;
+ const layout=()=>{const base=innerWidth<=760?72:92,step=innerWidth<=760?10:16;
    stacks.forEach(st=>{const cards=[...st.children];cards.forEach((c,i)=>c.style.top=(base+i*step)+'px');
      const tallest=Math.max(...cards.map(c=>c.offsetHeight)),fits=tallest+base+cards.length*step+20<innerHeight;
      st.classList.toggle('no-stick',!fits);});};
